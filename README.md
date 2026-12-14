@@ -14,11 +14,17 @@ All transactions in this dataset occurred within a single calendar day (Dec 1, 2
 
 sql/
 00_setup_raw_table.sql
+
 01_data_cleaning_and_staging.sql
+
 02_intraday_sales_velocity.sql
+
 03_advanced_analytics.sql
+
 sales_viz.ipynb
+
 images/
+
 
 
 
