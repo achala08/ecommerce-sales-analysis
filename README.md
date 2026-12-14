@@ -1,6 +1,5 @@
 # 🛒 Single-Day E-Commerce Sales Analysis
-An end-to-end data analytics project examining transactional data from a single-day 24-hour flash sale promotion. This project combines **PostgreSQL** for data cleaning and pipeline aggregation with **Python (Pandas, Matplotlib)** for exploratory data analysis, intraday customer segmentation, and market basket co-occurrence modeling.
-
+An end-to-end analysis of e-commerce transactions from a single day (1 Dec 2010). It uses PostgreSQL for data cleaning and analysis, and Python (pandas, matplotlib) for visualisation, customer segmentation and market basket analysis.
 
 ## Tools Used
 - **PostgreSQL / pgAdmin 4** — data cleaning, EDA, advanced SQL (CTEs, window functions)
