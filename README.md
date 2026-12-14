@@ -1,5 +1,5 @@
-# 🛒 24-Hour E-Commerce Flash Sale Performance Analysis
-An end-to-end data analytics project examining transactional data from a single-day 24-hour flash sale promotion. This project combines **MySQL** for data cleaning and pipeline aggregation with **Python (Pandas, Seaborn)** for exploratory data analysis, intraday customer segmentation, and market basket co-occurrence modeling.
+# 🛒 Single-Day E-Commerce Sales Analysis
+An end-to-end data analytics project examining transactional data from a single-day 24-hour flash sale promotion. This project combines **PostgreSQL** for data cleaning and pipeline aggregation with **Python (Pandas, Matplotlib)** for exploratory data analysis, intraday customer segmentation, and market basket co-occurrence modeling.
 
 
 ## Tools Used
